@@ -1,0 +1,6 @@
+{
+  "name": "Talshahar Open World",
+  "description": "A realistic 3D open-world rural Bangladeshi village simulator set in Talshahar Natun Bazar with vehicles, NPCs, and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
